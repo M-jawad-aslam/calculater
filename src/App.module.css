@@ -1,0 +1,59 @@
+.calcultor {
+  width: 320px;
+  margin: 100px auto;
+  background: linear-gradient(145deg, #1e1e1e, #2c2c2c);
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  padding: 20px;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+}
+.display {
+  background-color: #000;
+  color: #0ff;
+  font-size: 2rem;
+  text-align: right;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 20px;
+  box-shadow: inset 0 0 8px rgba(0, 255, 255, 0.2);
+  overflow-x: auto;
+}
+
+.buttonContainer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+.button {
+  background: #333;
+  border: none;
+  border-radius: 10px;
+  padding: 20px;
+  font-size: 1.2rem;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+}
+
+.button:hover {
+  background: #444;
+  transform: translateY(-2px);
+}
+
+.button:active {
+  transform: translateY(1px);
+  background: #555;
+}
+.buttonClear {
+  background: #e74c3c;
+}
+
+.buttonEqual {
+  background: #27ae60;
+}
+
+.buttonOperator {
+  background: #f39c12;
+}
